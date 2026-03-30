@@ -1,0 +1,8 @@
+build/
+*.exe
+*.o
+.vscode/ipch/
+.vscode/msvc.json
+.vscode/*.log
+.vscode/*.db
+.vscode/*.obj
