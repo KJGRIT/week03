@@ -32,16 +32,14 @@ public:
 };
 
 int main() {
-    // 윈도우 터미널에서 한글 깨짐 방지 (UTF-8)
+    
     SetConsoleOutputCP(65001);
     SetConsoleCP(65001);
 
-    // 정적 객체 체이닝
     Student s;
     s.setName("Kim")->setAge(20)->setScore(95.5);
     s.print();
 
-    // 동적 객체 체이닝
     Student *ps = new Student;
     ps->setName("Lee")->setAge(22)->setScore(88.0);
     ps->print();
